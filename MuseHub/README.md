@@ -57,4 +57,6 @@ Discovered and responsibly disclosed by:
 ## References
 
 - **Vendor changelog:** https://support.musehub.com/en/articles/17327414-windows-changelog#h_7d60fe0a42
-- **CVE record:** [CVE-2026-117338](https://www.cve.org/CVERecord?id=CVE-2026-117338)
+- **CVE record:** [CVE-2026-117338](https://www.cve.org/CVERecord?id=CVE-2026-117338) (RESERVED STATE)
+
+![Screenshot](images/reserved-cve.jpeg)
