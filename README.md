@@ -3,15 +3,15 @@ As a result of researching bugs, I often come across new and interesting vulnera
 
 # Security Researcher Acknowledgements:
 
-- Microsoft, September 2019
-- Microsoft, October 2019
-- WSO2, September 2020
-- Ab Initio Software, May 2021
-- F5 Networks, May 2023
-- F5 Networks, August 2023
-- Cisco Systems Inc., June 2024
-- SAP SE, July 2026
-- Autodesk, December 2026
+- **Microsoft** (September 2019)
+- **Microsoft** (October 2019)
+- **WSO2** (September 2020)
+- **Ab Initio Software** (May 2021)
+- **F5 Networks** (May 2023)
+- **F5 Networks** (August 2023)
+- **Cisco Systems** (June 2024)
+- **SAP SE** (July 2026)
+- **Autodesk** (December 2026)
 
 # My CVEs (*)
 
