@@ -1,4 +1,4 @@
-# CVE-2026-117338: MuseHub (Muse Group) Local Privilege Escalation to SYSTEM
+# MuseHub (Muse Group) Local Privilege Escalation to SYSTEM
 
 - **Severity:** High
 - **CVSS v3.1:** 7.8 - `CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H`
@@ -37,14 +37,12 @@ https://github.com/user-attachments/assets/552111a2-7d41-4819-b324-3ff396919883
 |------|----------|
 | 15/09/2026 | Responsible disclosure initiated via a MuseHub support request |
 | 17/09/2026 | MuseHub support replied and confirmed that communication could continue through that channel |
-| 17/09/2026 | CVE ID reservation requested from MITRE |
 | 18/09/2026 | Report and proof of concept sent to the MuseHub team |
 | 24/09/2026 | Vulnerability acknowledged by the vendor |
 | 28/09/2026 | Fix implemented by the MuseHub team |
 | 29/09/2026 | Fix confirmed using the release-candidate build provided by the MuseHub team |
 | 29/09/2026 | Public release of MuseHub `3.4.0 (2335)`, fixing the vulnerability and crediting the reporter |
 | 19/10/2026 | Public advisory published in coordination with the MuseHub support team |
-| 06/11/2026 | MITRE reserved CVE-2026-117338; pending publication |
 
 ## Credit
 
@@ -57,7 +55,3 @@ Discovered and responsibly disclosed by:
 ## References
 
 - **Vendor changelog:** https://support.musehub.com/en/articles/17327414-windows-changelog#h_7d60fe0a42
-- **CVE record:** [CVE-2026-117338](https://www.cve.org/CVERecord?id=CVE-2026-117338) (RESERVED STATE)
-- **VulDB record:** [https://vuldb.com/it/vuln/449491]
-
-![Screenshot](images/reserved-cve.jpeg)
